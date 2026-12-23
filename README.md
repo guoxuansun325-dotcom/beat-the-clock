@@ -54,9 +54,9 @@ Download **beat-the-clock.html** from the [latest release](https://github.com/gu
 
 ## Credits
 
-- Directed and designed by **药化猫科普社**
+- Directed and designed by **WESKER GS**
 - Levels, art, music and code by **Claude Opus 5.6**. The picture is drawn live in code, with no image files
-- *Leave the Light On for Me*: lyrics by 药化猫科普社, music made with Suno
+- *Leave the Light On for Me*: lyrics by WESKER GS, music made with Suno
 - Font: [Baloo 2](https://fonts.google.com/specimen/Baloo+2) by Ek Type. Duck: [freesound 517792](https://freesound.org/s/517792/)
 
 Found a bug, or a level that feels unfair? [Open an issue](https://github.com/guoxuansun325-dotcom/beat-the-clock/issues).
